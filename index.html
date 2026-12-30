@@ -548,6 +548,24 @@
   }
 
   /* JOURNEY */
+    .work-link{
+    display:inline-block;
+    margin-top:28px;
+    padding:12px 26px;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:0.12em;
+    color:var(--base);
+    background:var(--accent);
+    border:1px solid var(--accent);
+    border-radius:2px;
+    transition:background 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+  }
+  .work-link:hover, .work-link:focus-visible{
+    background:var(--accent-dim);
+    border-color:var(--accent-dim);
+    color:var(--primary);
+  }
   .journey-list{
     display:flex;
     flex-direction:column;
@@ -1024,6 +1042,7 @@
         <span class="stack-pill">PHP</span>
         <span class="stack-pill">Payment Integration</span>
       </div>
+       <a href="https://life-toursand-travels.vercel.app/login" class="work-link" target="_blank" rel="noopener">Visit Website</a>
     </div>
   </div>
 
@@ -1061,6 +1080,7 @@
 </section>
 
 <!-- JOURNEY -->
+ 
 <section id="journey">
   <span class="eyebrow reveal">Journey</span>
   <h2 class="section-title reveal">How this has developed, one step at a time.</h2>
@@ -1102,7 +1122,10 @@
       </div>
     </div>
   </div>
+  
 </section>
+
+
 
 <!-- EXPLORING -->
 <section id="exploring">
